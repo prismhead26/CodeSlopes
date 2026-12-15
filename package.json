@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "check": "npm run lint && npm test -- --ci",
     "clean": "rm -rf .next",
     "setup": "npm install && echo '\n✅ Dependencies installed!\n\n⚠️  Next steps:\n1. Copy .env.example to .env\n2. Add your Firebase credentials to .env\n3. Run npm run dev\n'",
     "test": "jest",
@@ -24,7 +25,8 @@
     "seed:categories": "npx ts-node --project tsconfig.seed.json scripts/seed-categories.ts",
     "seed:recalculate": "npx ts-node --project tsconfig.seed.json scripts/recalculate-counts.ts",
     "seed:blog-tutorials": "npx ts-node --project tsconfig.seed.json scripts/seed-blog-tutorials.ts",
-    "seed:all": "npm run seed:categories && npm run seed:blog-tutorials && npm run seed:recalculate"
+    "seed:all": "npm run seed:categories && npm run seed:blog-tutorials && npm run seed:recalculate",
+    "deploy": "node scripts/deploy.mjs"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",

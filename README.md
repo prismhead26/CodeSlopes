@@ -2,7 +2,6 @@
 
 A modern, full-featured tech and lifestyle blog with a powerful admin dashboard. Built with Next.js 15, Firebase, and TypeScript.
 
-[![Deploy to Firebase](https://github.com/prismhead26/CodeSlopes/actions/workflows/deploy.yml/badge.svg)](https://github.com/prismhead26/CodeSlopes/actions/workflows/deploy.yml)
 
 **Live Site:** [https://codeslopes.web.app](https://codeslopes.web.app)
 
@@ -61,7 +60,7 @@ Visit [http://localhost:3000](http://localhost:3000)
 - 🤖 **AI Integration** - OpenAI for content assistance (optional)
 - ✅ **Comprehensive Testing** - Jest, React Testing Library, Playwright
 - 🎯 **TypeScript** - Full type safety
-- 🚀 **CI/CD Ready** - GitHub Actions workflows
+- 🚀 **One-command deploy** - `npm run deploy` from your machine
 
 ---
 
@@ -373,6 +372,8 @@ PORT=3001 npm run dev
 | `npm run test:e2e` | Run Playwright E2E tests |
 | `npm run test:e2e:ui` | Run E2E tests with UI |
 | `npm run firebase:emulators` | Start Firebase emulators |
+| `npm run check` | Lint and the Jest tests |
+| `npm run deploy` | Check .env and the service account key, lint, test, then deploy hosting, Firestore, functions and storage (what the GitHub workflow did) |
 | `npm run firebase:deploy` | Deploy to Firebase |
 | `npm run firebase:deploy:rules` | Deploy only Firestore rules |
 
@@ -400,7 +401,7 @@ PORT=3001 npm run dev
 - **Testing:** Jest, React Testing Library, Playwright
 - **Code Quality:** ESLint, TypeScript strict mode
 - **Git Hooks:** Husky (optional)
-- **CI/CD:** GitHub Actions
+- **CI/CD:** none on GitHub (Actions is off on every prismhead26 repo since 2026-12-15); `npm run check` and `npm run deploy` run locally
 
 ### Optional Integrations
 - **AI:** OpenAI GPT-4 API
